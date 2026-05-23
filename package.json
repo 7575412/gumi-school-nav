@@ -1,7 +1,7 @@
 {
   "name": "gumi-schools-nav",
   "version": "1.0.0",
-  "main": "index.ts",
+  "main": "index",
   "dependencies": {
     "expo": "~56.0.3",
     "expo-location": "~56.0.12",
