@@ -11,7 +11,7 @@ import MapView, { Marker } from 'react-native-maps';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { RouteProp } from '@react-navigation/native';
 import { RootStackParamList } from '../App';
-import { openKakaoNav } from '../utils/navigation';
+import { openAppleNav } from '../utils/navigation';
 import { distanceKm } from '../utils/haversine';
 
 type Props = {
@@ -60,13 +60,13 @@ export function SchoolDetailScreen({ route }: Props) {
           activeOpacity={0.75}
           onPress={() => {
             if (coords) {
-              openKakaoNav(school, coords.lat, coords.lng);
+              openAppleNav(school, coords.lat, coords.lng);
             } else {
-              openKakaoNav(school, school.lat, school.lng);
+              openAppleNav(school, school.lat, school.lng);
             }
           }}
         >
-          <Text style={styles.buttonText}>카카오맵으로 길안내 시작</Text>
+          <Text style={styles.buttonText}>애플 지도로 길안내 시작</Text>
         </TouchableOpacity>
       </View>
     </SafeAreaView>
